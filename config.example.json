@@ -1,0 +1,17 @@
+{
+  "public_url": "https://your-app.example.com",
+  "timezone": "America/Halifax",
+  "cooldown_hours": 24,
+  "routes": {
+    "PNxxxxxxxx": {
+      "message": "Sorry we missed your call! How can we help? Reply STOP to opt out.",
+      "after_hours_message": "Sorry we missed you, we're closed right now. Text us what you need. Reply STOP to opt out.",
+      "hours": { "days": [0, 1, 2, 3, 4, 5], "start": 8, "end": 18 }
+    },
+    "+19025550100": {
+      "forward_to": "+19025550199",
+      "ring_seconds": 20,
+      "message": "Sorry we missed your call! How can we help? Reply STOP to opt out."
+    }
+  }
+}
